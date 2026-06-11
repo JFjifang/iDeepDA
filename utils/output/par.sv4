@@ -1,0 +1,12 @@
+Simulation Parameters:
+Case: FORAMW
+PHBULK = 8.2
+DICBULK = 2200.0
+UALKBULK = 2400.0
+NUM_GRID = 100
+RADIUS = 200.0
+Reaction rate constants:
+Kp1s = 0.1
+Km1s = 0.2
+Kp4 = 0.05
+Km4 = 0.03

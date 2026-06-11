@@ -1,0 +1,20 @@
+name: deepda
+
+channels:
+  - defaults
+  - conda-forge
+
+dependencies:
+  - python=3.9
+  - jupyterlab
+  - numpy
+  - h5py
+  - pyyaml
+  - pandas
+  - scipy
+  - netCDF4
+  - cartopy
+  - pytables=3.6.1
+  - openpyxl=3.0.5
+  - seaborn
+  - xarray=0.16.2
